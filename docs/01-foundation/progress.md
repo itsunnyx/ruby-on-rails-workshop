@@ -25,6 +25,13 @@ mode: ""
 
 _(Record observations, questions, and interventions below)_
 
+- [13:28] question: asked to read the project
+- [13:28] type: how-to
+- [13:28] independence: asked-directly
+- [13:29] question: wants me to read the Rails tutorial project to follow along
+- [13:29] type: how-to
+- [13:29] independence: asked-directly
+
 ---
 
 ## Branch Summary
