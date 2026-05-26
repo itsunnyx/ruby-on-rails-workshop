@@ -34,7 +34,7 @@ Rails.application.configure do
   # Don't care if the mailer can't send.
   config.action_mailer.raise_delivery_errors = false
 
-  # Make template changes take effect immediately.
+  # Make template changes take effect immediatelyconfig.action_mailer.default_url_options.
   config.action_mailer.perform_caching = false
 
   # Set localhost to be used by links generated in mailer templates.
