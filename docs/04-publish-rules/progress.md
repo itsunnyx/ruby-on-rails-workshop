@@ -10,15 +10,15 @@ mode: ""
 
 ## Branch 04-publish-rules
 ### Checkpoint 1: Where Do Business Rules Live?
-- Answered model correctly: ✅
-- Explained why: ✅
+- Answered model correctly:
+- Explained why:
 
 ### Checkpoint 2: Test-First Meaning
-- Understood fail-first: ✅
+- Understood fail-first:
 
 ### Checkpoint 3: changed? vs published_changed?
-- Explained difference: ✅
-- Understood combined logic: ✅
+- Explained difference:
+- Understood combined logic:
 
 ### Challenge: Write Test
 - Completed without hints:
